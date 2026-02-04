@@ -1,0 +1,12 @@
+{
+  "name": "Character Profile Binder",
+  "author": "Klopib",
+  "version": "0.1.1",
+  "description": "Automatically switches API connection profiles per character in group chats",
+  "display_name": "Character Profile Binder",
+  "requires": [],
+  "homePage": "https://github.com/Klopib/st-character-profile-binder",
+  "auto_update": false,
+  "js": "index.js",
+  "css": "style.css"
+}

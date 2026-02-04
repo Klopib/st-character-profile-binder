@@ -1,0 +1,29 @@
+{
+  "name": "st-character-profile-binder",
+  "version": "0.1.1",
+  "description": "SillyTavern extension for automatic API profile switching per character in group chats",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint src/**/*.js index.js",
+    "lint:fix": "eslint src/**/*.js index.js --fix",
+    "format": "prettier --write \"**/*.{js,json,md}\"",
+    "format:check": "prettier --check \"**/*.{js,json,md}\""
+  },
+  "keywords": [
+    "sillytavern",
+    "extension",
+    "api",
+    "profile",
+    "character",
+    "group-chat"
+  ],
+  "author": "Klopib",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,154 @@
+/**
+ * Character Profile Binder Extension Styles
+ * @author Klopib
+ * @version 0.1.0
+ */
+
+/* Character Settings UI */
+.character-profile-binder-settings {
+  margin: 10px 0;
+}
+
+.character-profile-binder-settings .inline-drawer {
+  border: 1px solid var(--SmartThemeBorderColor, #ccc);
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+.character-profile-binder-settings .inline-drawer-header {
+  padding: 10px;
+  cursor: pointer;
+  background-color: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.05));
+  border-radius: 5px 5px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.character-profile-binder-settings .inline-drawer-header:hover {
+  background-color: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.1));
+}
+
+.character-profile-binder-settings .inline-drawer-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.character-profile-binder-settings label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.character-profile-binder-settings select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 3px;
+  border: 1px solid var(--SmartThemeBorderColor, #ccc);
+  background-color: var(--SmartThemeBodyColor, #fff);
+  color: var(--SmartThemeEmColor, #000);
+}
+
+.character-profile-binder-settings .profile-binder-help {
+  color: var(--grey70, #666);
+  font-size: 0.9em;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+
+/* Status Indicator */
+.character-profile-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  background-color: var(--SmartThemeQuoteColor, rgba(100, 149, 237, 0.1));
+  border: 1px solid var(--SmartThemeBorderColor, rgba(100, 149, 237, 0.3));
+  border-radius: 12px;
+  font-size: 0.85em;
+  color: var(--SmartThemeEmColor, #333);
+  margin-left: 5px;
+  transition: all 0.3s ease;
+}
+
+.character-profile-indicator .profile-indicator-icon {
+  font-size: 0.9em;
+}
+
+.character-profile-indicator .profile-indicator-text {
+  font-weight: 500;
+}
+
+/* Active state animation */
+.character-profile-indicator.active {
+  background-color: var(--SmartThemeQuoteColor, rgba(76, 175, 80, 0.2));
+  border-color: var(--SmartThemeBorderColor, rgba(76, 175, 80, 0.5));
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+  animation: pulse 0.5s ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Dark theme support */
+@media (prefers-color-scheme: dark) {
+  .character-profile-binder-settings .inline-drawer {
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .character-profile-binder-settings .inline-drawer-header {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  .character-profile-binder-settings .inline-drawer-header:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .character-profile-indicator {
+    background-color: rgba(100, 149, 237, 0.15);
+    border-color: rgba(100, 149, 237, 0.4);
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .character-profile-indicator.active {
+    background-color: rgba(76, 175, 80, 0.25);
+    border-color: rgba(76, 175, 80, 0.6);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .character-profile-binder-settings .inline-drawer-content {
+    padding: 10px;
+  }
+
+  .character-profile-indicator {
+    font-size: 0.8em;
+    padding: 2px 6px;
+  }
+}
+
+/* Accessibility */
+.character-profile-binder-settings *:focus {
+  outline: 2px solid var(--SmartThemeBorderColor, #4CAF50);
+  outline-offset: 2px;
+}
+
+/* Loading state */
+.character-profile-binder-settings.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Error state */
+.character-profile-binder-settings.error select {
+  border-color: #f44336;
+  background-color: rgba(244, 67, 54, 0.05);
+}
